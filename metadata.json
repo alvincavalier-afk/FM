@@ -1,0 +1,5 @@
+{
+  "name": "FM 2.0 Enterprise Issue Tracker",
+  "description": "A high-performance React application for tracking, managing, and analyzing software issues and operational incidents in the FM 2.0 ecosystem, featuring real-time analytics and Gemini-powered issue insights.",
+  "requestFramePermissions": []
+}
